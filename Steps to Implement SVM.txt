@@ -1,0 +1,61 @@
+Steps to Implement SVM
+
+Import Required Libraries
+
+Use libraries like pandas (for dataset handling), scikit-learn (SVC for SVM).
+
+Prepare the Dataset
+
+Create or load a dataset in the form of a DataFrame.
+
+It should have features (independent variables) and a label (target variable).
+
+Example: Feature1, Feature2, and Label.
+
+Split Features and Labels
+
+Separate input features (X) and target labels (y).
+
+Features: columns used for prediction.
+
+Labels: column with class values (e.g., 0 or 1).
+
+Train-Test Split
+
+Divide the dataset into training set (to train the model) and test set (to evaluate the model).
+
+Usually split as 70% training and 30% testing (or 80%-20%).
+
+Choose the SVM Kernel
+
+linear → when data is linearly separable.
+
+rbf → when data is non-linear.
+
+poly → polynomial separation.
+
+Choose kernel based on the dataset pattern.
+
+Train the Model
+
+Fit the SVM model on the training dataset (X_train, y_train).
+
+The model learns the decision boundary (hyperplane) to separate the classes.
+
+Make Predictions
+
+Use the trained model to predict class labels on the test dataset (X_test).
+
+Evaluate the Model
+
+Compare predictions with actual labels (y_test).
+
+Use metrics like accuracy score, confusion matrix, precision, recall, F1-score.
+
+(Optional) Hyperparameter Tuning
+
+Adjust parameters like C (regularization), gamma, kernel type to improve performance.
+
+Deploy or Use the Model
+
+Once performance is good, use the model for real-time predictions on new data.
